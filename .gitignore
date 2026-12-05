@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# тимчасові файли запусків
+demo_files/
+page-*.jpg
+node_modules/
+
+# звіт і все, що стосується його збірки: здається окремо, не в репозиторії
+ЗВІТ.md
+ПОЯСНЕННЯ.md
+Звіт_лаб4_Биконя.docx
+Звіт_лаб4_Биконя.pdf
+report.js
+build_docx.js
+build_md.js
+output/

@@ -1,0 +1,12 @@
+# Нормалізація переводів рядків: шел-скрипти і код завжди з LF,
+# інакше на Linux run.sh падає з помилкою "\r: command not found".
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+
+# Двійкові файли не чіпати
+*.png binary
+*.bmp binary
+*.jpg binary
+*.docx binary
+*.pdf binary
